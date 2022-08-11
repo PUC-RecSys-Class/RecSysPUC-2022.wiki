@@ -5,6 +5,10 @@ Schafer, J. B., Frankowski, D., Herlocker, J., & Sen, S. (2007). Collaborative f
 ![image](https://user-images.githubusercontent.com/208111/184135592-e3885303-e4f8-4b6b-9960-1ac52cda2744.png)
 >> Es interesante como a lo largo de la historia, se suelen transformar las acciones cotidianas, que realizamos sin pensar, en algoritmos por la eficiencia intrínseca que conllevan.
 
+1.1 La matriz de ratings como problema de recomendación
+![image](https://user-images.githubusercontent.com/208111/184142154-70a7d8cc-f8bc-4221-bccf-159307cdfb6a.png)
+>> Sin embargo la matriz no debería ser mas explicativa?, por ejemplo en mi opinión en el caso presentado existe una gran perdida al no evaluar características de las películas tales como efectos, trama, mensaje, entre otros, que aportan una mayor información del producto y que puede ser de utilidad para la recomendación de otras personas.
+
 2. Vulnerabilidad de CF a bots y otros hacks sociales
 ![image](https://user-images.githubusercontent.com/208111/184135823-5a50177e-6a4c-4c00-af11-1f8038fa012b.png)
 >> Si se quiere que un sistema recomendador basado en CF sea realmente bueno, por ejemplo, no se debería permitir que el director de Sharknado utilice bots (por decir algo) para realizar miles de críticas positivas a su película, consiguiendo así que esta sea recomendada a los usuarios deliberadamente.
@@ -29,6 +33,12 @@ Schafer, J. B., Frankowski, D., Herlocker, J., & Sen, S. (2007). Collaborative f
 Data Distribution, Underlying meaning, Data Persistance
 ![image](https://user-images.githubusercontent.com/208111/184137930-460e904d-fb25-4be5-b87b-11a3cf385f9a.png)
 >> En resumen, Se puede decir que necesitamos: Una gran cantidad de usuarios que generen datos subjetivos con respecto a una gran cantidad de items los cuales deben mantenerse re levantes a lo largo del tiempo para poder usar algoritmos de CF de manera óptima.Es curioso como hoy endía se puede ver el uso de estos algoritmos en gran parte de redes sociales donde los usuarios Son canto evaluadores como los items que son evaluados. También como se utilizan estos algoritmos de CF para noticias y carros de compra, que son ejemplos de cosas en las que funcionan maI O no está recomendado su uso
+
+
+7.1 Distribución de los datos y efectos sobre CF
+![image](https://user-images.githubusercontent.com/208111/184141708-dad097d6-6460-4b41-8641-55c13e5c8e9c.png)
+>> Entonces, esto quiere decir que un CF termina "discriminando" a nuevos items? Usar un sistema así en algún servicio de compra y venta (como mercado libre, por ejemplo), provocaría que a los nuevos usuarios vendedores se les dificulte más vender que a los viejos usuarios?
+
 
 8. Sobre-especialización, novedad, diversidad
 ![image](https://user-images.githubusercontent.com/208111/184138459-29d42e9f-4ed1-46be-8342-4b627774700d.png)
