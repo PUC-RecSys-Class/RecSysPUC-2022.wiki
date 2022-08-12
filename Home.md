@@ -9,7 +9,7 @@
 
 ## Tareas de ayudantes
 
-### Editar wiki 
+### Editar repo 
 * links de slides de clase
 * links de slides, video de estudiantes
 
